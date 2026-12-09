@@ -115,9 +115,13 @@ VahanSetu is optimized for one-click deployment on Render.
 | **Start Command** | `gunicorn --chdir vahansetu app:app --bind 0.0.0.0:$PORT` |
 | **Health Check** | `/health` |
 
----
+----
 
 ## 🛡️ Security & Performance
 - **Environment Isolation**: Uses `python-dotenv` for managing secure keys.
 - **Diagnostic API**: Visit `/health` to verify database connectivity and frontend integrity.
 - **Emergency Fallback**: The UI includes a safety net that serves high-fidelity demo data if the primary database node is inaccessible.
+
+
+
+
